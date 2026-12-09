@@ -1,0 +1,5 @@
+description = "Review prices for the coming weeks and suggest changes with a reason for each. Changes nothing until you agree."
+prompt = """
+Use the pricing-strategy skill and the Hostemi MCP tools. Review my prices for: {{args}}
+If I named no listing or period, use every listing and the next 30 nights. Read the calendar, price rules and pricing signals first. Suggest changes with a reason for each, then ask before proposing any change.
+"""

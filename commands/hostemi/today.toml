@@ -1,0 +1,4 @@
+description = "What needs my attention in Hostemi today: arrivals, departures, guest messages, requests and anything blocked."
+prompt = """
+Use the Hostemi MCP tools. Start with get_context. Then tell me, per listing, today's and tomorrow's arrivals and departures, unanswered guest messages, booking or change requests waiting for me, and anything in the attention list. Keep it short, listing names first. Change nothing. {{args}}
+"""

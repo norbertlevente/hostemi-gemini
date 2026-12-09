@@ -1,0 +1,11 @@
+{
+  "name": "hostemi",
+  "version": "1.0.0",
+  "description": "Run your vacation rentals from Gemini CLI with Hostemi: one calendar, prices and minimum stays, bookings, guest messages, reviews and your booking website across Airbnb, Booking.com, Vrbo, Expedia and more. Sign in in the browser; every change guests or platforms would see is shown to you first.",
+  "mcpServers": {
+    "hostemi": {
+      "httpUrl": "https://mcp.hostemi.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
